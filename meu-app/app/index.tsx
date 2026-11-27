@@ -16,7 +16,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     backgroundColor: '#efefef',
-    padding: 25,
+    padding: 20,
   },
   titulo: {
     fontSize: 20,
