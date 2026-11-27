@@ -3,7 +3,13 @@ import { Ionicons } from '@expo/vector-icons';
 
 export default function LayoutGaveta() {
   return (
-    <Drawer>
+    <Drawer
+      screenOptions={{
+        headerStyle: { backgroundColor: '#007AFF' },
+        headerTintColor: '#fff',
+        headerTitleAlign: 'center',
+      }}
+    >
       <Drawer.Screen
         name="index"
         options={{
@@ -13,6 +19,7 @@ export default function LayoutGaveta() {
           ),
         }}
       />
+
       <Drawer.Screen
         name="screens/perfil"
         options={{
@@ -22,6 +29,7 @@ export default function LayoutGaveta() {
           ),
         }}
       />
+
       <Drawer.Screen
         name="screens/configuracao"
         options={{
@@ -31,15 +39,18 @@ export default function LayoutGaveta() {
           ),
         }}
       />
+
       <Drawer.Screen
         name="screens/seguranca"
         options={{
           title: 'Segurança',
+          headerStyle: { backgroundColor: 'red' },
           drawerIcon: ({ color, size }) => (
             <Ionicons name="shield-checkmark-outline" color={color} size={size} />
           ),
         }}
       />
+      
     </Drawer>
   );
 }

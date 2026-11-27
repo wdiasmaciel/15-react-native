@@ -1,8 +1,10 @@
 import { View, Text, StyleSheet } from 'react-native';
 
-export default function Inicio() {
+export default function Home() {
   return (
     <View style={styles.container}>
+      <Text style={styles.titulo}>Home Page</Text>
+      <View style={styles.separador} />
       <Text>Tela Inicial (Deslize do canto esquerdo para abrir o menu)</Text>
     </View>
   );
@@ -10,9 +12,23 @@ export default function Inicio() {
 
 const styles = StyleSheet.create({
   container: {
-    padding: 20,
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
+    backgroundColor: '#efefef',
+    padding: 25,
+  },
+  titulo: {
+    fontSize: 20,
+    fontWeight: 'bold',
+  },
+  separador: {
+    marginVertical: 50,
+    height: 1,
+    width: '80%',
+    borderWidth: 1,
+    borderColor: 'orange',
+    backgroundColor: 'orange',
   },
 });
+
