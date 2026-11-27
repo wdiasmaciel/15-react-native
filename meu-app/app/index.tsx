@@ -5,7 +5,7 @@ export default function Home() {
     <View style={styles.container}>
       <Text style={styles.titulo}>Home Page</Text>
       <View style={styles.separador} />
-      <Text>Tela Inicial (Deslize do canto esquerdo para abrir o menu)</Text>
+      <Text style={styles.texto}>Tela Inicial (Deslize do canto esquerdo para abrir o menu)</Text>
     </View>
   );
 }
@@ -30,5 +30,6 @@ const styles = StyleSheet.create({
     borderColor: 'orange',
     backgroundColor: 'orange',
   },
+  texto: {textAlign: 'center',},
 });
 
